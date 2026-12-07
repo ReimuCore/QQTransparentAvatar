@@ -14,10 +14,10 @@ function png(alpha=true) {
   return Buffer.concat([Buffer.from([137,80,78,71,13,10,26,10]),chunk('IHDR',header),chunk('IDAT',zlib.deflateSync(Buffer.alloc((8*(alpha?4:3)+1)*8))),chunk('IEND',Buffer.alloc(0))]);
 }
 async function harness(t, behavior={}) {
-  const root=await fs.mkdtemp(path.join(os.tmpdir(),'RetroQQAvatar-test-'));
+  const root=await fs.mkdtemp(path.join(os.tmpdir(),'QQTransparentAvatar-test-'));
   t.after(async()=>{
     const resolved=path.resolve(root);
-    if(path.dirname(resolved)!==path.resolve(os.tmpdir())||!path.basename(resolved).startsWith('RetroQQAvatar-test-'))throw new Error('Unsafe cleanup target');
+    if(path.dirname(resolved)!==path.resolve(os.tmpdir())||!path.basename(resolved).startsWith('QQTransparentAvatar-test-'))throw new Error('Unsafe cleanup target');
     await fs.rm(resolved,{recursive:true,force:true});
   });
   const image=path.join(root,'input.png'),config=path.join(root,'webui.json'),out=path.join(root,'results');

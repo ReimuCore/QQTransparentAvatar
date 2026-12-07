@@ -2,7 +2,7 @@ using System.Diagnostics;
 using System.Text;
 using System.Text.Json;
 
-namespace RetroQQAvatar;
+namespace QQTransparentAvatar;
 
 internal sealed class AppSettings
 {

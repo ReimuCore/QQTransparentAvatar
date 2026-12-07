@@ -1,6 +1,6 @@
 using System.Drawing.Imaging;
 
-namespace RetroQQAvatar;
+namespace QQTransparentAvatar;
 
 internal static class Program
 {

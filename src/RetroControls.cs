@@ -2,7 +2,7 @@ using System.Drawing.Drawing2D;
 using System.ComponentModel;
 using System.Runtime.InteropServices;
 
-namespace RetroQQAvatar;
+namespace QQTransparentAvatar;
 
 internal static class Retro
 {

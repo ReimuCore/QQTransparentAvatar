@@ -2,7 +2,7 @@ using System.Diagnostics;
 using System.Text.Json;
 using System.Text.RegularExpressions;
 
-namespace RetroQQAvatar;
+namespace QQTransparentAvatar;
 
 internal sealed class MainForm : RetroWindow
 {
@@ -26,7 +26,7 @@ internal sealed class MainForm : RetroWindow
     private bool connected, busy;
     private readonly ToolTip tips = new();
 
-    public MainForm(AppSettings settings, bool previewMode=false) : base("透明头像小工具", new Size(800,620))
+    public MainForm(AppSettings settings, bool previewMode=false) : base("QQ 透明头像上传工具", new Size(800,620))
     {
         this.settings=settings; this.previewMode=previewMode;
         var accountGroup=new RetroGroup { Title="登录账号",Bounds=new Rectangle(16,44,768,101) };
@@ -72,7 +72,7 @@ internal sealed class MainForm : RetroWindow
         var status=new Panel { Bounds=new Rectangle(3,594,794,23),Anchor=AnchorStyles.Left|AnchorStyles.Right|AnchorStyles.Bottom };
         status.Paint+=(_,e)=>Retro.Edge(e.Graphics,status.ClientRectangle,true);
         statusLabel=LabelAt("就绪",8,2,610,19);
-        var version=LabelAt("LOCAL  /  v1.0.2",635,2,149,19);version.TextAlign=ContentAlignment.MiddleRight;
+        var version=LabelAt("LOCAL  /  v1.0.3",635,2,149,19);version.TextAlign=ContentAlignment.MiddleRight;
         status.Controls.AddRange([statusLabel,version]);
         Controls.AddRange([accountGroup,imageGroup,uploadButton,backupButton,progress,operationLabel,logBox,status]);
         AcceptButton=uploadButton;
@@ -270,7 +270,7 @@ internal sealed class MainForm : RetroWindow
         if(previewMode)return;
         try{settings.Uin=accountBox.Text.Trim();settings.Save();}catch{AppendLog("当前目录无法保存设置，其他功能仍可继续使用。");}
     }
-    private void ShowError(string message)=>MessageBox.Show(this,message,"透明头像小工具",MessageBoxButtons.OK,MessageBoxIcon.Information);
+    private void ShowError(string message)=>MessageBox.Show(this,message,"QQ 透明头像上传工具",MessageBoxButtons.OK,MessageBoxIcon.Information);
     protected override void Dispose(bool disposing)
     {
         if(disposing){image?.Dispose();tips.Dispose();}

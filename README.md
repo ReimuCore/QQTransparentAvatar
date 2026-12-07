@@ -1,12 +1,14 @@
-# RetroQQAvatar · QQ 透明头像小工具
+# QQTransparentAvatar · QQ 透明头像上传工具
 
-一个 Win98 风格的 Windows 桌面工具，通过**已登录的本机 NapCat**，将透明 PNG 设置为 QQ 头像。
+通过**已登录的本机 NapCat**，上传并保留 QQ 头像的 PNG 透明背景。提供简单的 Windows 桌面窗口，方便选图、核对账号和执行上传。
 
 支持拖入图片、棋盘格/深浅底色预览、账号核对、旧头像备份，以及上传后的真实透明像素检查。
 
+界面采用 Win98 风格，项目的核心功能是透明头像上传。
+
 ![应用界面示意](docs/screenshot.png)
 
-**[下载 Windows 版 v1.0.2](dist/RetroQQAvatar-v1.0.2.zip?raw=true)** · [更新记录](CHANGELOG.md) · [MIT 许可证](LICENSE)
+**[下载 Windows 版 v1.0.3](dist/QQTransparentAvatar-v1.0.3.zip?raw=true)** · [更新记录](CHANGELOG.md) · [MIT 许可证](LICENSE)
 
 > 这是头像上传工具，不是 QQ 登录器。它依赖本机 NapCat 已经能够正常登录目标账号，不提供独立登录、解封或绕过账号限制的能力。
 
@@ -27,7 +29,7 @@
 ## 安装与首次配置
 
 1. 下载上面的 ZIP，**完整解压到固定、可写的目录**。保留 DLL、JSON 和 `backend.mjs`，不要只复制 EXE，也不要长期从压缩包临时预览目录运行。
-2. 双击 `RetroQQAvatar.exe`，点击右上角“设置”。
+2. 双击 `QQTransparentAvatar.exe`，点击右上角“设置”。
 3. 选择 NapCat 安装目录。Shell 版应选择包含 `NapCatWinBootMain.exe` 的目录，程序会尝试查找管理配置。
 4. 若未自动找到配置，手动选择该实例使用的 `webui.json`。常见位置如下，其中版本号以你的安装为准：
 
@@ -128,10 +130,10 @@ NapCat 的 `set_qq_avatar` 支持图片路径，见 [官方接口文档](https:/
 node --test .\tests\backend.test.mjs
 
 # 单独编译
-dotnet publish .\src\RetroQQAvatar.csproj -c Release -o .\artifacts\app
+dotnet publish .\src\QQTransparentAvatar.csproj -c Release -o .\artifacts\app
 
 # 自绘控件尺寸、最小化恢复和缩放检查，不联网
-.\artifacts\app\RetroQQAvatar.exe --paint-test .\artifacts\paint-test.json
+.\artifacts\app\QQTransparentAvatar.exe --paint-test .\artifacts\paint-test.json
 ```
 
 后端包含 7 项隔离测试；界面包含 92 项绘制回归检查。它们不修改真实 QQ 头像。另有真实 NapCat 连接与透明头像上传的本机验证记录；完整鼠标点击流程尚未完成自动化验证。

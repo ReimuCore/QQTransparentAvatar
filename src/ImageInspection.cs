@@ -1,7 +1,7 @@
 using System.Drawing.Imaging;
 using System.Security.Cryptography;
 
-namespace RetroQQAvatar;
+namespace QQTransparentAvatar;
 
 internal sealed class ImageInspection : IDisposable
 {

@@ -1,7 +1,7 @@
 using System.Reflection;
 using System.Text.Json;
 
-namespace RetroQQAvatar;
+namespace QQTransparentAvatar;
 
 internal static class PaintRegression
 {

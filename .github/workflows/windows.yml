@@ -29,6 +29,6 @@ jobs:
         run: ./scripts/build.ps1
       - uses: actions/upload-artifact@v7.0.2
         with:
-          name: RetroQQAvatar-windows
+          name: QQTransparentAvatar-windows
           path: dist/*.zip
           if-no-files-found: error
