@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "QQTransparentAvatar/1.0.3": {
+        "runtime": {
+          "QQTransparentAvatar.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "QQTransparentAvatar/1.0.3": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
