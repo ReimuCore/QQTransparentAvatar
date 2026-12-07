@@ -1,0 +1,26 @@
+# Build products and local state
+**/bin/
+**/obj/
+artifacts/
+**/data/
+**/results/
+**/logs/
+**/cache/
+.vs/
+*.user
+*.suo
+*.pdb
+Thumbs.db
+.DS_Store
+
+# Never commit real NapCat configuration or credentials
+webui.json
+settings.json
+napcat*.json
+onebot11*.json
+*.local.json
+*.local.ps1
+.env
+.env.*
+
+# The small, clean Windows ZIP in dist/ is intentionally versioned.
